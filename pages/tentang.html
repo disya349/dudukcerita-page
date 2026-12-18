@@ -5,7 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- EDIT: judul tab & deskripsi buat Google -->
 <title>Tentang | Duduk Cerita</title>
-<meta name="description" content="Kenali Duduk Cerita lebih dalam: cerita awal, nilai yang kami pegang, dan cara kami bikin psikoedukasi.">
+<meta name="description" content="Kenali Duduk Cerita lebih dalam: cerita awal, nilai yang kami pegang, perbedaan psikolog dan psikiater, serta cara kami bikin psikoedukasi.">
+<link rel="canonical" href="https://dudukcerita.vercel.app/pages/tentang.html">
+<link rel="icon" type="image/webp" href="/assets/image/logo/duduk-cerita-tumpuk.webp">
+<link rel="apple-touch-icon" href="/assets/image/logo/duduk-cerita-tumpuk.webp">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Duduk Cerita">
+<meta property="og:locale" content="id_ID">
+<meta property="og:url" content="https://dudukcerita.vercel.app/pages/tentang.html">
+<meta property="og:title" content="Tentang | Duduk Cerita">
+<meta property="og:description" content="Kenali Duduk Cerita lebih dalam: cerita awal, nilai yang kami pegang, perbedaan psikolog dan psikiater, serta cara kami bikin psikoedukasi.">
+<meta property="og:image" content="https://dudukcerita.vercel.app/assets/image/logo/duduk-cerita-tumpuk.webp">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Tentang | Duduk Cerita">
+<meta name="twitter:description" content="Cerita awal, visi misi, nilai C.O.R.E, dan cara Duduk Cerita menghadirkan psikoedukasi berbasis sains.">
+<meta name="twitter:image" content="https://dudukcerita.vercel.app/assets/image/logo/duduk-cerita-tumpuk.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
@@ -16,20 +30,23 @@
 
 <header class="nav">
   <div class="wadah">
-    <a class="logo" href="/index.html"><img src="/assets/image/logo/duduk-cerita-horizontal.webp" width="1000" height="98" alt="Duduk Cerita"></a>
+    <a class="logo" href="/"><img src="/assets/image/logo/duduk-cerita-horizontal.webp" width="1000" height="98" alt="Duduk Cerita"></a>
     <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu-nav"><span></span><span></span><span></span></button>
-    <ul id="menu-nav">
-      <li><a href="/pages/podcast.html">Podcast</a></li>
-      <li><a href="/pages/blog.html">Blog</a></li>
-      <li><a href="/pages/tentang.html">Tentang</a></li>
-      <li><a href="/pages/team.html">Tim</a></li>
-    </ul>
+    <nav aria-label="Navigasi utama">
+      <ul id="menu-nav">
+        <li><a href="/pages/podcast.html">Podcast</a></li>
+        <li><a href="/pages/blog.html">Blog</a></li>
+        <li><a href="/pages/tentang.html" aria-current="page">Tentang</a></li>
+        <li><a href="/pages/team.html">Tim</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
 
+<main>
 <section class="kepala">
   <div class="wadah">
-    <a class="balik" href="/index.html">&larr; Kembali</a>
+    <a class="balik" href="/">&larr; Kembali</a>
     <p class="catatan">Kenalan lebih dalam</p>
     <h1>Tentang Duduk Cerita</h1>
     <!-- EDIT: penjelasan singkat -->
@@ -60,9 +77,9 @@
     <p>Klik tiap tab buat lihat gambarannya.</p>
 
     <div class="tabs" role="tablist" aria-label="Gambaran kebutuhan kesehatan mental">
-      <button class="tab" role="tab" aria-selected="true"><span>1</span>Kebutuhan</button>
-      <button class="tab" role="tab" aria-selected="false"><span>2</span>Layanan</button>
-      <button class="tab" role="tab" aria-selected="false"><span>3</span>Jembatan</button>
+      <button type="button" class="tab" role="tab" aria-selected="true"><span>1</span>Kebutuhan</button>
+      <button type="button" class="tab" role="tab" aria-selected="false"><span>2</span>Layanan</button>
+      <button type="button" class="tab" role="tab" aria-selected="false"><span>3</span>Jembatan</button>
     </div>
 
     <div class="panel" role="tabpanel">
@@ -140,19 +157,19 @@
     <!-- EDIT: sesuaikan bahasanya kalau perlu -->
     <p>Pilih satu buat lihat bedanya.</p>
     <div class="tabs" role="tablist" aria-label="Bedanya psikolog, psikiater, dan Duduk Cerita">
-      <button class="tab" role="tab" aria-selected="true">Psikolog</button>
-      <button class="tab" role="tab" aria-selected="false">Psikiater</button>
-      <button class="tab" role="tab" aria-selected="false">Duduk Cerita</button>
+      <button type="button" class="tab" role="tab" aria-selected="true">Psikolog</button>
+      <button type="button" class="tab" role="tab" aria-selected="false">Psikiater</button>
+      <button type="button" class="tab" role="tab" aria-selected="false">Duduk Cerita</button>
     </div>
-      <div class="panel" role="tabpanel">
-        <article class="kartu"><h3>Psikolog</h3><dl class="beda-dl"><dt>Latar belakang</dt><dd>Lulusan psikologi yang melanjutkan pendidikan profesi.</dd><dt>Yang dikerjakan</dt><dd>Asesmen, konseling, dan psikoterapi.</dd><dt>Catatan</dt><dd>Tidak meresepkan obat.</dd></dl></article>
-      </div>
-      <div class="panel" role="tabpanel" hidden>
-        <article class="kartu"><h3>Psikiater</h3><dl class="beda-dl"><dt>Latar belakang</dt><dd>Dokter yang mengambil spesialis kedokteran jiwa.</dd><dt>Yang dikerjakan</dt><dd>Diagnosis medis dan penanganannya, termasuk terapi obat bila perlu.</dd><dt>Catatan</dt><dd>Bisa meresepkan obat.</dd></dl></article>
-      </div>
-      <div class="panel" role="tabpanel" hidden>
-        <article class="kartu"><h3>Duduk Cerita</h3><dl class="beda-dl"><dt>Latar belakang</dt><dd>Lulusan dan mahasiswa psikologi.</dd><dt>Yang dikerjakan</dt><dd>Psikoedukasi berbasis sains, biar kamu paham dan tahu harus ke mana.</dd><dt>Catatan</dt><dd>Bukan diagnosis dan bukan terapi.</dd></dl></article>
-      </div>
+    <div class="panel" role="tabpanel">
+      <article class="kartu"><h3>Psikolog</h3><dl class="beda-dl"><dt>Latar belakang</dt><dd>Lulusan psikologi yang melanjutkan pendidikan profesi.</dd><dt>Yang dikerjakan</dt><dd>Asesmen, konseling, dan psikoterapi.</dd><dt>Catatan</dt><dd>Tidak meresepkan obat.</dd></dl></article>
+    </div>
+    <div class="panel" role="tabpanel" hidden>
+      <article class="kartu"><h3>Psikiater</h3><dl class="beda-dl"><dt>Latar belakang</dt><dd>Dokter yang mengambil spesialis kedokteran jiwa.</dd><dt>Yang dikerjakan</dt><dd>Diagnosis medis dan penanganannya, termasuk terapi obat bila perlu.</dd><dt>Catatan</dt><dd>Bisa meresepkan obat.</dd></dl></article>
+    </div>
+    <div class="panel" role="tabpanel" hidden>
+      <article class="kartu"><h3>Duduk Cerita</h3><dl class="beda-dl"><dt>Latar belakang</dt><dd>Lulusan dan mahasiswa psikologi.</dd><dt>Yang dikerjakan</dt><dd>Psikoedukasi berbasis sains, biar kamu paham dan tahu harus ke mana.</dd><dt>Catatan</dt><dd>Bukan diagnosis dan bukan terapi.</dd></dl></article>
+    </div>
   </div>
 </section>
 
@@ -171,7 +188,7 @@
         <ol>
           <li>Jadi ruang kolaboratif ilmu psikologi bagi semua praktisi: mahasiswa, lulusan sarjana, psikolog umum, sampai psikolog profesional.</li>
           <li>Jadi ruang untuk menghidupkan dan menerapkan literasi psikologi di masyarakat.</li>
-          <li>Jadi gate keeper dalam psychological first aid.</li>
+          <li>Jadi penggerak literasi awal dalam <em>psychological first aid</em> (PFA) non-klinis dan mengarahkan ke bantuan profesional.</li>
         </ol>
       </article>
       <article class="kartu">
@@ -200,12 +217,17 @@
   </div>
 </section>
 
-<section class="batas">
+<section class="batas" id="bantuan">
   <div class="wadah">
     <p class="catatan">Satu hal penting</p>
     <h2>Teman ngobrol, bukan pengganti profesional</h2>
     <!-- EDIT: sesuaikan kalimat batasan -->
-    <p>Duduk Cerita adalah media psikoedukasi, bukan layanan diagnosis atau terapi. Kalau kamu lagi kewalahan, ceritalah ke psikolog atau psikiater, atau orang terdekat yang kamu percaya.</p>
+    <p>Duduk Cerita adalah media psikoedukasi berbasis sains, bukan layanan diagnosis atau terapi. Kalau kamu atau orang terdekat lagi kewalahan, ceritalah ke orang yang kamu percaya atau hubungi layanan resmi berikut:</p>
+    <ul class="rujukan">
+      <li><strong>Healing119.id (Kemenkes RI):</strong> hubungi <strong>119 ekstensi 8</strong> atau chat WhatsApp lewat <a href="https://www.healing119.id" target="_blank" rel="noopener">healing119.id</a> (gratis, 24 jam, dukungan psikologis awal &amp; krisis).</li>
+      <li><strong>Puskesmas &amp; BPJS Kesehatan:</strong> akses layanan kesehatan jiwa atau psikolog klinis, serta rujukan berjenjang ke RSUD/Psikiater.</li>
+      <li><strong>Kondisi darurat keselamatan jiwa:</strong> segera menuju <strong>IGD rumah sakit terdekat</strong> bersama keluarga atau orang tepercaya.</li>
+    </ul>
   </div>
 </section>
 
@@ -219,18 +241,19 @@
     </div>
   </div>
 </section>
+</main>
 
 <!-- Footer: sama di semua halaman -->
 <footer>
-  <a class="logo" href="/index.html"><img src="/assets/image/logo/duduk-cerita-horizontal.webp" width="1000" height="98" alt="Duduk Cerita" loading="lazy"></a>
+  <a class="logo" href="/"><img src="/assets/image/logo/duduk-cerita-horizontal.webp" width="1000" height="98" alt="Duduk Cerita" loading="lazy"></a>
   <div class="sosmed">
     <a href="https://instagram.com/dudukcerita.id" target="_blank" rel="noopener">Instagram</a>
     <a href="https://open.noice.id/catalog/bb728cef-943c-4de5-a036-f1ba72d7c10d" target="_blank" rel="noopener">Noice</a>
     <a href="https://open.spotify.com/show/5ro07TWW1B1qlpnfPcXH9s" target="_blank" rel="noopener">Spotify</a>
     <a href="https://www.youtube.com/@dudukceritaid" target="_blank" rel="noopener">YouTube</a>
-    
   </div>
   <div class="hashtag">#MembiasakanBerPsikologi</div>
+  <p class="disclaimer">Duduk Cerita adalah media psikoedukasi berbasis sains, bukan layanan diagnosis atau pengganti terapi profesional.</p>
 </footer>
 </body>
 </html>

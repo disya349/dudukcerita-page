@@ -5,7 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- EDIT: judul tab & deskripsi buat Google -->
 <title>Blog | Duduk Cerita</title>
-<meta name="description" content="Tulisan psikoedukasi dari Duduk Cerita.">
+<meta name="description" content="Tulisan psikoedukasi berbasis sains dari lulusan dan mahasiswa S1 psikologi Duduk Cerita, ditulis santai dan mudah dicerna.">
+<link rel="canonical" href="https://dudukcerita.vercel.app/pages/blog.html">
+<link rel="icon" type="image/webp" href="/assets/image/logo/duduk-cerita-tumpuk.webp">
+<link rel="apple-touch-icon" href="/assets/image/logo/duduk-cerita-tumpuk.webp">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Duduk Cerita">
+<meta property="og:locale" content="id_ID">
+<meta property="og:url" content="https://dudukcerita.vercel.app/pages/blog.html">
+<meta property="og:title" content="Blog | Duduk Cerita">
+<meta property="og:description" content="Tulisan psikoedukasi berbasis sains dari Duduk Cerita, ditulis santai dan mudah dicerna.">
+<meta property="og:image" content="https://dudukcerita.vercel.app/assets/image/logo/duduk-cerita-tumpuk.webp">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Blog | Duduk Cerita">
+<meta name="twitter:description" content="Tulisan psikoedukasi berbasis sains dari Duduk Cerita, ditulis santai dan mudah dicerna.">
+<meta name="twitter:image" content="https://dudukcerita.vercel.app/assets/image/logo/duduk-cerita-tumpuk.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
@@ -16,24 +30,27 @@
 
 <header class="nav">
   <div class="wadah">
-    <a class="logo" href="/index.html"><img src="/assets/image/logo/duduk-cerita-horizontal.webp" width="1000" height="98" alt="Duduk Cerita"></a>
+    <a class="logo" href="/"><img src="/assets/image/logo/duduk-cerita-horizontal.webp" width="1000" height="98" alt="Duduk Cerita"></a>
     <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu-nav"><span></span><span></span><span></span></button>
-    <ul id="menu-nav">
-      <li><a href="/pages/podcast.html">Podcast</a></li>
-      <li><a href="/pages/blog.html">Blog</a></li>
-      <li><a href="/pages/tentang.html">Tentang</a></li>
-      <li><a href="/pages/team.html">Tim</a></li>
-    </ul>
+    <nav aria-label="Navigasi utama">
+      <ul id="menu-nav">
+        <li><a href="/pages/podcast.html">Podcast</a></li>
+        <li><a href="/pages/blog.html" aria-current="page">Blog</a></li>
+        <li><a href="/pages/tentang.html">Tentang</a></li>
+        <li><a href="/pages/team.html">Tim</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
 
+<main>
 <section class="kepala">
   <div class="wadah">
-    <a class="balik" href="/index.html">&larr; Kembali</a>
+    <a class="balik" href="/">&larr; Kembali</a>
     <p class="catatan">Tulisan yang gampang dicerna</p>
     <h1>Blog</h1>
     <!-- EDIT: penjelasan blog -->
-    <p>Psikoedukasi dari mahasiswa S1 psikologi, ditulis santai dan dijaga biar nggak nyasar ke hoaks.</p>
+    <p>Psikoedukasi dari lulusan dan mahasiswa S1 psikologi, ditulis santai dan dijaga biar nggak nyasar ke hoaks.</p>
   </div>
 </section>
 <section class="halaman">
@@ -70,20 +87,19 @@
     -->
   </div>
 </section>
+</main>
 
 <!-- Footer: sama di semua halaman -->
 <footer>
-  <a class="logo" href="/index.html"><img src="/assets/image/logo/duduk-cerita-horizontal.webp" width="1000" height="98" alt="Duduk Cerita" loading="lazy"></a>
+  <a class="logo" href="/"><img src="/assets/image/logo/duduk-cerita-horizontal.webp" width="1000" height="98" alt="Duduk Cerita" loading="lazy"></a>
   <div class="sosmed">
     <a href="https://instagram.com/dudukcerita.id" target="_blank" rel="noopener">Instagram</a>
     <a href="https://open.noice.id/catalog/bb728cef-943c-4de5-a036-f1ba72d7c10d" target="_blank" rel="noopener">Noice</a>
     <a href="https://open.spotify.com/show/5ro07TWW1B1qlpnfPcXH9s" target="_blank" rel="noopener">Spotify</a>
     <a href="https://www.youtube.com/@dudukceritaid" target="_blank" rel="noopener">YouTube</a>
-    <!-- Aktifkan lagi kalau URL resmi Medium sudah ada:
-    
-    -->
   </div>
   <div class="hashtag">#MembiasakanBerPsikologi</div>
+  <p class="disclaimer">Duduk Cerita adalah media psikoedukasi berbasis sains, bukan layanan diagnosis atau pengganti terapi profesional.</p>
 </footer>
 </body>
 </html>

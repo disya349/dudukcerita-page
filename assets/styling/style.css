@@ -49,7 +49,8 @@ section { padding: 80px 0; }
 .nav .wadah { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-top: 12px; padding-bottom: 12px; }
 .nav ul { display: flex; flex-wrap: wrap; gap: 22px; list-style: none; margin: 0; padding: 0; }
 .nav ul a { color: var(--putih); text-decoration: none; font-weight: 600; }
-.nav ul a:hover { color: var(--kuning); }
+.nav ul a:hover, .nav ul a[aria-current="page"] { color: var(--kuning); }
+.nav ul a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
 .logo { display: inline-flex; align-items: center; }
 .logo img { height: 17px; width: auto; max-width: none; }
 
@@ -178,6 +179,7 @@ footer .sosmed { display: flex; flex-wrap: wrap; gap: 20px; justify-content: cen
 footer .sosmed a { color: var(--putih); font-weight: 600; }
 footer .sosmed a:hover { color: var(--kuning); }
 footer .hashtag { color: var(--kuning); font-family: var(--font-tulisan); font-size: 1.4rem; }
+footer .disclaimer { max-width: 60ch; margin: 12px auto 0; font-size: .85rem; opacity: .8; line-height: 1.5; }
 
 /* ===== HALAMAN TENTANG ===== */
 .cerita-awal { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
@@ -249,6 +251,9 @@ footer .hashtag { color: var(--kuning); font-family: var(--font-tulisan); font-s
 .batas { background: var(--navy); color: var(--putih); }
 .batas .catatan { color: var(--kuning); }
 .batas p { max-width: 62ch; }
+.batas .rujukan { margin: 20px 0 0; padding-left: 20px; max-width: 62ch; }
+.batas .rujukan li { margin-bottom: 8px; }
+.batas .rujukan a { color: var(--kuning); font-weight: 600; }
 .cta-tengah { text-align: center; }
 .cta-tengah .aksi-baris { justify-content: center; }
 
@@ -259,6 +264,8 @@ footer .hashtag { color: var(--kuning); font-family: var(--font-tulisan); font-s
   footer .logo img { height: 18px; }
 
   .burger { display: flex; }
+  .nav nav { display: none; width: 100%; }
+  .nav.buka nav { display: block; }
   .nav ul { display: none; flex-direction: column; flex-wrap: nowrap; gap: 0; width: 100%; padding-top: 8px; }
   .nav.buka ul { display: flex; }
   .nav ul li + li { border-top: 1px solid rgba(255, 255, 255, .15); }
@@ -268,6 +275,8 @@ footer .hashtag { color: var(--kuning); font-family: var(--font-tulisan); font-s
   .profil .foto { width: 140px; height: 140px; }
   .beda-dl { grid-template-columns: 1fr; gap: 2px; }
   .beda-dl dd { margin-bottom: 10px; }
+  .seg { display: grid; grid-template-columns: 1fr; width: 100%; border-radius: 16px; }
+  .seg button + button { border-top: 2px solid var(--navy); }
 
   .shorts-grid { display: flex; gap: 12px; margin-right: -24px; padding: 0 24px 12px 0; overflow-x: auto; scroll-snap-type: x mandatory; }
   .short { flex: 0 0 200px; scroll-snap-align: start; }
